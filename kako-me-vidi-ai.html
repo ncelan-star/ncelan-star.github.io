@@ -312,12 +312,6 @@
   }
   footer .f-inner{max-width:1280px;margin:0 auto;border-top:1px solid rgba(242,245,247,.14);padding-top:1.4rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 
-  @media (prefers-reduced-motion: reduce){
-    html{scroll-behavior:auto}
-    *,*::before,*::after{animation-duration:.001s !important;animation-iteration-count:1 !important;transition-duration:.001s !important}
-    .reveal{opacity:1;transform:none}
-    .intro p .w{opacity:1}
-  }
 </style>
 </head>
 <body>
@@ -509,7 +503,7 @@
 <script>
 (function(){
   "use strict";
-  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var reduced = false;
 
   /* ---------- marquee ---------- */
   var words = ["Novinar","Glazbenik","DJ","Autor","Kolumnist","Producent","Poduzetnik","Istraživač AI-ja"];
